@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Car Evaluation</title>
+</head>
+
+<body>
+    <header>
+        <div class="title">
+            <h2>Sistema de Avaliação de Carros</h2>
+            <br>
+            <p>Este sistema foi desenvolvido para auxiliar na avaliação de carros.</p>
+            <p>Para isso, basta preencher os campos abaixo com os dados do paciente e clicar em "Avaliar".</p>
+        </div>
+        <div class="banner">
+            <img src="img/images.jpg">
+        </div>
+    </header>
+
+    <!-- Opções para adicionar um novo item -->
+
+    <section class="newItem">
+        <input type="text" id="newMarca" placeholder="Marca">
+        <input type="text" id="newBprice" placeholder="Buying Price">
+        <input type="text" id="newMaintenance" placeholder="Maintenance">
+        <input type="text" id="newDoor" placeholder="Door">
+        <input type="text" id="newPersons" placeholder="Persons">
+        <input type="text" id="newLboot" placeholder="Luggage Boot">
+        <input type="text" id="newSafety" placeholder="Safety">
+        <button type="button" onclick="newItem(event)" class="addBtn">Avaliar</button>
+    </section> <!-- Tabela com items existentes -->
+    <section class="items">
+        <div class="table-container">
+            <table id="myTable">
+                <tr>
+                    <th>Marca</th>
+                    <th>Buying Price</th>
+                    <th>Maintenance</th>
+                    <th>Door</th>
+                    <th>Persons</th>
+                    <th>Luggage Boot</th>
+                    <th>Safety</th>
+                    <th>Avaliação</th>
+                    <th><img src="https://cdn-icons-png.flaticon.com/512/126/126468.png" width="15" height="15"></th>
+                    <!-- <th><img src="img/edit.png" width="15" height="15"></th> -->
+                </tr>
+            </table>
+        </div>
+    </section>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

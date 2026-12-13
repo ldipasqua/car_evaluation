@@ -1,0 +1,65 @@
+[2026-12-13 18:08:24,908] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:24] "GET /openapi/ HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:08:24,950] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:24] "[36mGET /openapi/swagger/images/swagger.svg HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:08:25,982] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:25] "GET /openapi/swagger HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:08:26,021] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:26] "[36mGET /openapi/swagger/css/swagger-ui.css HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:08:26,027] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:26] "[36mGET /openapi/swagger/js/swagger-ui-bundle.js HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:08:26,029] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:26] "[36mGET /openapi/swagger/js/swagger-ui-standalone-preset.js HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:08:26,116] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:26] "GET /openapi/openapi.json HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:08:34,147] ERROR log_exception() L875  Exception on /car [POST] - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\flask\app.py L875 
+Traceback (most recent call last):
+  File "C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\flask_cors\extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\flask_openapi3\scaffold.py", line 138, in view_func
+    response = func(**func_kwargs)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Laura Di Pasqua\OneDrive\Documentos\Posgraduacao\Sprint_Qualidade\mvp-car-evaluation\car_evaluation\app.py", line 109, in predict
+    outcome = int(modelo.predict(X_input)[0])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'unacc'
+[2026-12-13 18:08:34,147] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:08:34] "[35m[1mPOST /car HTTP/1.1[0m" 500 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:48,794] INFO _log() L97   [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.17:5000 - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:48,795] INFO _log() L97   [33mPress CTRL+C to quit[0m - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:49,851] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:49] "[32mGET / HTTP/1.1[0m" 302 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:49,862] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:49] "[36mGET /front/index.html HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:49,888] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:49] "[36mGET /front/styles.css HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:49,892] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:49] "[36mGET /front/scripts.js HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:49,892] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:49] "[36mGET /front/img/images.jpg HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:56,616] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:56] "[32mGET /docs HTTP/1.1[0m" 302 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:56,653] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:56] "GET /openapi/ HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:56,682] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:56] "[36mGET /openapi/swagger/images/swagger.svg HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:58,566] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:58] "GET /openapi/swagger HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:58,603] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:58] "[36mGET /openapi/swagger/css/swagger-ui.css HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:58,607] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:58] "[36mGET /openapi/swagger/js/swagger-ui-bundle.js HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:58,609] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:58] "[36mGET /openapi/swagger/js/swagger-ui-standalone-preset.js HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:09:58,688] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:09:58] "GET /openapi/openapi.json HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:10:07,817] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:10:07] "POST /car HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:10:33,986] WARNING predict() L130  Erro ao adicionar carro 'Ford', Carro já existente na base :/ - call_trace=C:\Users\Laura Di Pasqua\OneDrive\Documentos\Posgraduacao\Sprint_Qualidade\mvp-car-evaluation\car_evaluation\app.py L130 
+[2026-12-13 18:10:33,986] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:10:33] "[31m[1mPOST /car HTTP/1.1[0m" 409 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:10:46,752] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:10:46] "POST /car HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:11:07,123] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:11:07] "POST /car HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:11:39,054] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:11:39] "POST /car HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:11:59,839] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:11:59] "POST /car HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:24:50,911] INFO _log() L97   [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.17:5000 - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:24:50,911] INFO _log() L97   [33mPress CTRL+C to quit[0m - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:24:52,226] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:24:52] "[32mGET / HTTP/1.1[0m" 302 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:24:52,242] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:24:52] "GET /front/index.html HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-13 18:24:52,271] INFO _log() L97   127.0.0.1 - - [13/Dec/2026 18:24:52] "GET /front/styles.css HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  

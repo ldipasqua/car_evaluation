@@ -6,12 +6,13 @@ from typing import Union
 
 from  model import Base
 
-# colunas = Pregnancies,Glucose,BloodPressure,SkinThickness,test,BMI,DiabetesPedigreeFunction,Age,Outcome
 
 class Car(Base):
-    __tablename__ = 'pacientes'
+    __tablename__ = 'car'
     
     id = Column(Integer, primary_key=True)
+    marca = Column("Marca", String(50))    
+    placa = Column("Placa", String(50), unique=True)
     buying_price= Column("BuyingPrice", Integer)
     maintenance = Column("Maintenance", Integer)
     door = Column("Door", Integer)
@@ -21,7 +22,7 @@ class Car(Base):
     outcome = Column("CarEvaluation", String(50), nullable=True)
     data_insercao = Column(DateTime, default=datetime.now())
     
-    def __init__(self, buying_price:int, maintenance:int, door:int, persons:str,
+    def __init__(self, marca: str, placa: str, buying_price:int, maintenance:int, door:int, persons:str,
                  lug_boot:int, safety:int, outcome:str, 
                  data_insercao:Union[DateTime, None] = None):
         """
@@ -35,8 +36,10 @@ class Car(Base):
             lug_boot: the size of luggage boot (small, medium, high)
             safety: estimated safety of the car (low, medium, high)            
             outcome: car evaluation (unacceptable, acceptable, good, very good)
-            data_insercao: data de quando o paciente foi inserido à base
+            data_insercao: data de quando o carro foi inserido à base
         """
+        self.marca = marca        
+        self.placa = placa
         self.buying_price= buying_price
         self.maintenance = maintenance
         self.door = door
