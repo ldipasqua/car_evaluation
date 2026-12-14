@@ -207,24 +207,24 @@ def delete_car(query: CarBuscaSchema):
     """
 
     car_placa = unquote(query.placa)
-    logger.debug(f"Deletando dados sobre paciente #{car_placa}")
+    logger.debug(f"Deletando dados do carro com numero de placa {car_placa}")
 
     # Criando conexão com a base
     session = Session()
 
     # Buscando carro por placa
-    carro = (
+    car = (
         session.query(Car).filter(Car.placa == car_placa).first()
     )
 
-    if not carro:
+    if not car:
         error_msg = "Carro não encontrado na base :/"
         logger.warning(
             f"Erro ao deletar o carro com placa '{car_placa}', {error_msg}"
         )
         return {"message": error_msg}, 404
     else:
-        session.delete(carro)
+        session.delete(car)
         session.commit()
         logger.debug(f"Deletado carro com placa {car_placa}")
         return {

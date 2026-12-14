@@ -4,21 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
-
     <title>Car Evaluation</title>
 </head>
 
-<body>
-    <header>
-        <div class="title">
-            <h2>Sistema de Avaliação de Carros</h2>
-            <br>
-            <p>Este sistema foi desenvolvido para auxiliar na avaliação de carros.</p>
-            <p>Para isso, basta preencher os campos abaixo com os dados do paciente e clicar em "Avaliar".</p>
+<body class="bebas-neue-regular">
+    <nav class="navbar bg-1 fg-2">
+        <div class="container-fluid">
+            <a class="navbar-brand">A OFICINA ONLINE</a>
         </div>
-        <div class="banner">
-            <img src="img/images.jpg">
+    </nav>
+    <header class="bebas-neue-regular">
+        <div class="title">
+            <h1>O diagnóstico antes da sua compra</h1>
+            <p>Este sistema foi desenvolvido para auxiliar na avaliação de carros.</p>
+            <p>Por favor, inserir os campos abaixo com os dados do carro e clicar em "Avaliar".</p>
         </div>
     </header>
 
@@ -26,32 +31,71 @@
 
     <section class="newItem">
         <input type="text" id="newMarca" placeholder="Marca">
-        <input type="text" id="newBprice" placeholder="Buying Price">
-        <input type="text" id="newMaintenance" placeholder="Maintenance">
-        <input type="text" id="newDoor" placeholder="Door">
-        <input type="text" id="newPersons" placeholder="Persons">
-        <input type="text" id="newLboot" placeholder="Luggage Boot">
-        <input type="text" id="newSafety" placeholder="Safety">
+        <input type="text" id="newPlaca" placeholder="Placa">
+        <select class="form-control" id="newBprice">
+            <option>Preço</option>
+            <option value="0">Baixo</option>
+            <option value="1">Médio</option>
+            <option value="2">Alto</option>
+            <option value="3">Muito alto</option>
+        </select>
+        <select class="form-control" id="newMaintenance">
+            <option>Manutenção</option>
+            <option value="0">Baixa</option>
+            <option value="1">Média</option>
+            <option value="2">Alta</option>
+            <option value="3">Muito alta</option>
+        </select>
+        <select class="form-control" id="newDoor">
+            <option>Portas</option>
+            <option value="0">2</option>
+            <option value="1">3</option>
+            <option value="2">4</option>
+            <option value="3">5 ou mais</option>
+        </select>
+        <select class="form-control" id="newPersons">
+            <option>Capacidade de Pessoas</option>
+            <option value="0">2</option>
+            <option value="1">4</option>
+            <option value="2">5 ou mais</option>
+        </select>
+        <select class="form-control" id="newLboot">
+            <option>Porta-malas</option>
+            <option value="0">Pequeno</option>
+            <option value="1">Médio</option>
+            <option value="2">Grande</option>
+        </select>
+        <select class="form-control" id="newSafety">
+            <option>Segurança</option>
+            <option value="0">Baixa</option>
+            <option value="1">Média</option>
+            <option value="2">Alta</option>
+        </select>
         <button type="button" onclick="newItem(event)" class="addBtn">Avaliar</button>
-    </section> <!-- Tabela com items existentes -->
+    </section>
+
+    <!-- Tabela com items existentes -->
     <section class="items">
         <div class="table-container">
             <table id="myTable">
                 <tr>
                     <th>Marca</th>
-                    <th>Buying Price</th>
-                    <th>Maintenance</th>
-                    <th>Door</th>
-                    <th>Persons</th>
-                    <th>Luggage Boot</th>
-                    <th>Safety</th>
+                    <th>Placa</th>
+                    <th>Preço</th>
+                    <th>Manutenção</th>
+                    <th>Portas</th>
+                    <th>Pessoas</th>
+                    <th>Porta-malas</th>
+                    <th>Segurança</th>
                     <th>Avaliação</th>
                     <th><img src="https://cdn-icons-png.flaticon.com/512/126/126468.png" width="15" height="15"></th>
-                    <!-- <th><img src="img/edit.png" width="15" height="15"></th> -->
                 </tr>
             </table>
         </div>
     </section>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
     <script src="scripts.js"></script>
 </body>
 

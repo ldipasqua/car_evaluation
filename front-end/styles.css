@@ -1,52 +1,63 @@
 body,
 ul,
 li {
-    font-family: tahoma;
+    font-family: "Bebas Neue, sans-serif";
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    background-color: rgb(138, 160, 210);
+    background-color: rgb(90, 156, 123);
 }
+
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar-brand {
+    font-size: 35px;
+}
+
 
 header {
-    background-color: rgb(138, 160, 210);
-    text-align: center;
-    position: relative;
-    width: 100%;
+    background-image: url('img/images.jpg');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
 
 .title {
-    color: white;
-    width: 100%;
-    background-color: rgb(38, 19, 105);
-    display: inline-block;
-    padding: 2px 0px;
-    position: sticky;
-    top: 0px;
-}
-
-.banner {
-    height: 150px;
-    overflow: hidden;
-}
-
-.banner img {
-    margin: 0px 0px 0px 0px;
-    width: 100%;
+    color: rgb(172, 232, 210);
+    text-align: center;
+    background-color: rgba(9, 82, 58, 0.75);
+    padding: 32px 64px;
+    border-radius: 8px;
 }
 
 .newItem {
-    background-color: rgb(138, 160, 210);
+    background-color: rgba(9, 82, 58);
     padding: 30px 40px;
     color: white;
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
     justify-content: center;
-    align-items: center;
+    align-items: flex-end;
 }
 
-.newItem input {
+.newItem .form-field {
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: white;
+}
+
+.newItem input,
+.newItem select {
     padding: 8px 12px;
     margin: 3px;
     border: 1px solid #ccc;
@@ -54,12 +65,20 @@ header {
     min-width: 140px;
     font-size: 14px;
     transition: border-color 0.3s ease;
+    background-color: white;
+    color: #333;
 }
 
-.newItem input:focus {
+.newItem .form-field select,
+.newItem .form-field input {
+    margin: 0;
+}
+
+.newItem input:focus,
+.newItem select:focus {
     outline: none;
-    border-color: rgb(88, 49, 215);
-    box-shadow: 0 0 5px rgba(35, 32, 24, 0.3);
+    border-color: rgba(10, 41, 198, 0.489);
+    box-shadow: 0 0 5px rgb(117, 232, 213);
 }
 
 .newItem:after {
@@ -121,7 +140,7 @@ header {
 table,
 th,
 td {
-    border: 1px solid #ddd;
+    border: 1px solid #ffffff;
     border-collapse: collapse;
     cursor: pointer;
     position: relative;
@@ -133,7 +152,7 @@ td {
 
 th {
     background-color: rgb(35, 32, 24);
-    color: white;
+    color: rgb(255, 255, 255);
     font-weight: bold;
     text-align: center;
     position: sticky;
@@ -143,10 +162,12 @@ th {
 
 td {
     text-align: center;
+    color: black;
 }
 
 table {
     background-color: white;
+    color: black;
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
@@ -165,6 +186,27 @@ table {
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     -webkit-overflow-scrolling: touch;
+}
+
+.diagnostic-unacc {
+    background-color: #f44336 !important;
+    color: rgb(0, 0, 0);
+}
+
+.diagnostic-acc {
+    background-color: #f9f632 !important;
+    color: rgb(0, 0, 0);
+}
+
+.diagnostic-good {
+    background-color: #201bb7 !important;
+    color: rgb(0, 0, 0);
+}
+
+.diagnostic-vgood {
+    background-color: #057528 !important;
+    color: rgb(0, 0, 0);
+
 }
 
 /* Responsive design for mobile devices */
@@ -213,15 +255,21 @@ table {
         margin: 10px;
     }
 
-    .newItem input {
+    .newItem input,
+    .newItem select,
+    .newItem .form-field {
         width: 100%;
         max-width: 300px;
         margin: 5px 0;
+        box-sizing: border-box;
+    }
+
+    .newItem input,
+    .newItem select {
         padding: 12px;
         border: 1px solid #ccc;
         border-radius: 4px;
         font-size: 16px;
-        box-sizing: border-box;
     }
 
     .addBtn {
@@ -274,7 +322,8 @@ table {
         gap: 10px;
     }
 
-    .newItem input {
+    .newItem input,
+    .newItem select {
         padding: 10px;
         margin: 3px;
         border: 1px solid #ccc;
@@ -310,7 +359,8 @@ table {
         gap: 10px;
     }
 
-    .newItem input {
+    .newItem input,
+    .newItem select {
         padding: 10px 15px;
         margin: 5px;
         border: 1px solid #ccc;
@@ -322,6 +372,10 @@ table {
 
 tr:nth-child(odd) {
     background-color: #eee;
+}
+
+tr:nth-child(even) {
+    background-color: white;
 }
 
 th:nth-child(1) {
