@@ -10,7 +10,7 @@ from flask_cors import CORS
 # Instanciando o objeto OpenAPI
 info = Info(title="Minha API", version="1.0.0")
 app = OpenAPI(
-    __name__, info=info, static_folder="front-end", static_url_path="/front"
+    __name__, info=info, static_folder="front", static_url_path="/front"
 )
 CORS(app)
 
