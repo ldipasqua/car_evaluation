@@ -1,10 +1,6 @@
-from schemas import CarViewSchema
 from flask_openapi3 import OpenAPI, Info, Tag
 from flask import redirect
 from urllib.parse import unquote
-
-from sqlalchemy.exc import IntegrityError
-
 from model import *
 from logger import logger
 from schemas import *
@@ -17,6 +13,12 @@ app = OpenAPI(
     __name__, info=info, static_folder="front-end", static_url_path="/front"
 )
 CORS(app)
+
+# Instanciando as classes e carregando o pipeline ao iniciar o servidor. Dessa forma, a predição vai ser de milisegundos.
+preprocessador = PreProcessador()
+modelo = Pipeline().carrega_pipeline(
+    "./machine-learning/pipelines/modelo_car_evaluation.pkl"
+)
 
 # Definindo tags para agrupamento das rotas
 home_tag = Tag(
@@ -65,10 +67,9 @@ def get_cars():
 
     if not cars:
         # Se não houver carros cadastrados
-        return {"carros": []}, 200
+        return {"cars": []}, 200
     else:
-        logger.debug(f"%d carros econtrados" % len(cars))
-        print(cars)
+        logger.debug(f"%d carros econtrados" % len(cars))        
         return apresenta_cars(cars), 200
 
 
@@ -87,10 +88,6 @@ def predict(form: CarSchema):
     Retorna uma representação dos carros e diagnósticos associados.
 
     """
-    # Instanciando classes
-    preprocessador = PreProcessador()
-    pipeline = Pipeline()
-
     # Recuperando os dados do formulário
     marca = form.marca    
     placa = form.placa
@@ -101,14 +98,9 @@ def predict(form: CarSchema):
     lug_boot = form.lug_boot
     safety = form.safety
 
-    # Preparando os dados para o modelo
+    # preparando os dados
     X_input = preprocessador.preparar_form(form)
-    X_scaled = preprocessador.scaler(X_input)
-    # Carregando modelo
-    model_path = "./machine-learning/models/cart_car_evaluation.pkl"
-    modelo = Model().carrega_modelo(model_path)
-    # Realizando a predição
-    outcome = str(modelo.predict(X_scaled)[0])
+    outcome = str(modelo.predict(X_input)[0])
 
     car = Car(
         marca=marca,        

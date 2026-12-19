@@ -1,4 +1,3 @@
-from openpyxl.drawing import spreadsheet_drawing
 from sqlalchemy import Column, String, Integer, DateTime, Float
 from sqlalchemy.orm import relationship
 from datetime import datetime
@@ -20,7 +19,7 @@ class Car(Base):
     lug_boot = Column("LuggageBoot", Integer)
     safety = Column("Safety", Integer)
     outcome = Column("CarEvaluation", String(50), nullable=True)
-    data_insercao = Column(DateTime, default=datetime.now())
+    data_insercao = Column(DateTime, default=datetime.now)
     
     def __init__(self, marca: str, placa: str, buying_price:int, maintenance:int, door:int, persons:str,
                  lug_boot:int, safety:int, outcome:str, 
