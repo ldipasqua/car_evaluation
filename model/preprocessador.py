@@ -48,6 +48,6 @@ class PreProcessador:
     def scaler(self, X_train):
         """ Normaliza os dados. """
         # normalização/padronização
-        scaler = pickle.load(open('./machine-learning/scalers/classificador.pkl', 'rb'))
+        scaler = pickle.load(open('./machine-learning/scalers/standard_scaler_car_evaluation.pkl', 'rb'))
         reescaled_X_train = scaler.transform(X_train)
         return reescaled_X_train

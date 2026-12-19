@@ -103,11 +103,12 @@ def predict(form: CarSchema):
 
     # Preparando os dados para o modelo
     X_input = preprocessador.preparar_form(form)
+    X_scaled = preprocessador.scaler(X_input)
     # Carregando modelo
-    model_path = "./machine-learning/scalers/classificador.pkl"
-    modelo = pipeline.carrega_pipeline(model_path)
+    model_path = "./machine-learning/models/cart_car_evaluation.pkl"
+    modelo = Model().carrega_modelo(model_path)
     # Realizando a predição
-    outcome = str(modelo.predict(X_input)[0])
+    outcome = str(modelo.predict(X_scaled)[0])
 
     car = Car(
         marca=marca,        
