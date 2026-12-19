@@ -2,3 +2,19 @@
 [2026-12-19 14:15:17,370] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 14:15:17] "GET /cars HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\Lib\site-packages\werkzeug\_internal.py L97  
 [2026-12-19 14:15:17,413] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 14:15:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 - - call_trace=C:\Lauradipasqua\anaconda3\Lib\site-packages\werkzeug\_internal.py L97  
 [2026-12-19 14:15:21,748] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 14:15:21] "DELETE /car?placa=345MGN456 HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:14,359] INFO _log() L97   [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.10:5000 - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:14,365] INFO _log() L97   [33mPress CTRL+C to quit[0m - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:16,867] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:16] "[32mGET / HTTP/1.1[0m" 302 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:17,086] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:17] "[36mGET /front/index.html HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:17,130] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:17] "[36mGET /front/styles.css HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:17,132] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:17] "[36mGET /front/scripts.js HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:17,171] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:17] "[36mGET /front/img/images.jpg HTTP/1.1[0m" 304 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:17,289] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:17] "GET /cars HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:49,037] WARNING get_car() L177  Erro ao buscar o carro com placa '345TGH567', Carro com placa 345TGH567 não encontrado na base :/ - call_trace=C:\Users\Laura Di Pasqua\OneDrive\Documentos\Posgraduacao\Sprint_Qualidade\mvp-car-evaluation\car_evaluation\app.py L177 
+[2026-12-19 15:46:49,040] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:49] "[33mGET /car?placa=345TGH567 HTTP/1.1[0m" 404 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:49,118] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:49] "POST /car HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:46:49,130] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:46:49] "GET /cars HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 15:47:08,880] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 15:47:08] "DELETE /car?placa=AB123ERF HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
