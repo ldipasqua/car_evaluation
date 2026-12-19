@@ -56,15 +56,17 @@ Abra o [http://localhost:5000/#/](http://localhost:5000/#/) no navegador para ve
 
 ## Fluxo de navegação e Uso da Interface
 
-!(/img/img1.png)
+![Interface Principal](/img/img1.png)
 
 A interface do site apresenta um formulário onde o usuário poderá inserir os dados do carro. Na parte inferior se apresenta uma tabela para visualizar os dados já cadastrados na base na medida que o usuário vai inserindo novos carros.
 
-!(/img/im2.png)
+![Interface Principal](/img/img2.png)
 
 O usuário logo depois de inserir os dados e selecionar as características do carro, clicando no botão "Avaliar", vai receber uma mensagem da consola com a predição do modelo de machine learning.
 
-!(/img/im3.png)
+![Interface Principal](/img/img3.png)
 
 Finalmente, o carro se adicionará na tabela junto com a predição feita pelo modelo.
+
+![Interface Principal](/img/img4.png)
 
