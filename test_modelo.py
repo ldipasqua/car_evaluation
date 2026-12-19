@@ -3,7 +3,7 @@ from sklearn.metrics import accuracy_score, f1_score
 from sklearn.preprocessing import OrdinalEncoder
 from model import Carregador, Pipeline
 
-# To run: pytest -v test_modelos.py
+# To run: pytest -v test_modelo.py
 
 URL_DADOS = "./machine-learning/dados/car_data.csv"
 MODEL_PATH = "./machine-learning/pipelines/modelo_car_evaluation.pkl"
