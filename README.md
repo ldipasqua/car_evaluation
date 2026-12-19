@@ -26,6 +26,9 @@ https://archive.ics.uci.edu/dataset/19/car+evaluation
 
 ---
 
+O notebook contendo o processo de criação do modelo de machine learning encontra-se na pasta:
+https://github.com/ldipasqua/car_evaluation/blob/main/machine-learning/MVP_Car_Evaluation.ipynb
+
 ## Instalação
 
 Será necessário ter todas as libs python listadas no requirements.txt instaladas. Após clonar o repositório, é necessário ir ao diretório raiz, pelo terminal para poder executar os comandos descritos abaixo.
