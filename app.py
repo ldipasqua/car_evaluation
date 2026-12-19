@@ -51,6 +51,7 @@ def docs():
     tags=[car_tag],
     responses={"200": CarViewSchema, "404": ErrorSchema},
 )
+
 def get_cars():
     """Lista todos os carros cadastrados na base
     Args:
