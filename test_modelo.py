@@ -48,7 +48,7 @@ def test_desempenho_modelo_dt():
 
 
 def test_predicoes_casos_esperados():
-    """Valida predições esperadas para cenários conhecidos (sanidade)."""
+    """Valida predições esperadas para cenários conhecidos."""
     modelo = Pipeline().carrega_pipeline(MODEL_PATH)
 
     # [buying, maintainance, doors, persons, lug_boot, safety]
