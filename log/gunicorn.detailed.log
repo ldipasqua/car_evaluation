@@ -33,3 +33,14 @@
 [2026-12-19 12:53:40,372] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 12:53:40] "[33mGET /car?placa=345MGN456 HTTP/1.1[0m" 404 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
 [2026-12-19 12:53:40,427] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 12:53:40] "POST /car HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
 [2026-12-19 12:53:40,450] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 12:53:40] "GET /cars HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:20,095] INFO _log() L97   [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.17:5000 - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:20,095] INFO _log() L97   [33mPress CTRL+C to quit[0m - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:21,798] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 13:20:21] "[32mGET / HTTP/1.1[0m" 302 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:21,912] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 13:20:21] "GET /front/index.html HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:21,937] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 13:20:21] "GET /front/styles.css HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:21,939] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 13:20:21] "GET /front/scripts.js HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:21,954] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 13:20:21] "GET /front/img/images.jpg HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
+[2026-12-19 13:20:22,003] INFO _log() L97   127.0.0.1 - - [19/Dec/2026 13:20:22] "GET /cars HTTP/1.1" 200 - - call_trace=C:\Lauradipasqua\anaconda3\envs\env\Lib\site-packages\werkzeug\_internal.py L97  
